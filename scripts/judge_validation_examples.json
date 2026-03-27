@@ -1,0 +1,27 @@
+[
+  {
+    "event": "Fed raises policy rate by 75 bps amid persistent core inflation",
+    "relevant_comment": "The rate hike should cool demand-sensitive sectors over 6-12 months, but sticky services inflation may remain elevated due to wage persistence.",
+    "irrelevant_comment": "I like hiking and the weather is nice this week. This event reminds me of my vacation photos."
+  },
+  {
+    "event": "Major shipping disruptions in the Red Sea increase global freight costs",
+    "relevant_comment": "Higher freight costs can pass through to goods prices and import channels, adding near-term upside pressure to US sticky core inflation.",
+    "irrelevant_comment": "My favorite movie soundtrack is underrated and has great violin solos."
+  },
+  {
+    "event": "Large US labor strike in transportation and logistics sector",
+    "relevant_comment": "A prolonged strike may reduce supply reliability and raise distribution costs, which can feed into sticky service prices if contracts reset upward.",
+    "irrelevant_comment": "The striker in soccer scored three goals and won the championship final."
+  },
+  {
+    "event": "Unexpected collapse in global oil prices from demand slowdown",
+    "relevant_comment": "Cheaper energy can ease headline inflation quickly, but sticky core disinflation depends on second-round effects through wages and services.",
+    "irrelevant_comment": "Oil painting techniques are beautiful, especially in Renaissance portrait art."
+  },
+  {
+    "event": "Government announces broad fiscal stimulus checks to households",
+    "relevant_comment": "Fiscal transfers may lift household demand and inflation expectations, increasing pressure on sticky service components unless offset by tighter policy.",
+    "irrelevant_comment": "My keyboard switch collection has 42 different colors and sounds."
+  }
+]
